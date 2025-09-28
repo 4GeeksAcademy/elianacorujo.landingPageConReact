@@ -1,6 +1,6 @@
 // src/js/component/Card.js
 import React from "react";
-import PropTypes from "prop-types"; // Importamos PropTypes
+import PropTypes from "prop-types"; 
 
 export const Card = (props) => {
     return (
@@ -17,8 +17,6 @@ export const Card = (props) => {
     );
 };
 
-// Buenas prácticas: definir los tipos de las props
-// Esto ayuda a prevenir errores.
 Card.propTypes = {
     imageUrl: PropTypes.string,
     title: PropTypes.string,
